@@ -11,4 +11,4 @@ it is necessary to install mytonctrl as the root user:
 su root -c 'bash install.sh -m <mode>'
 ```
 
-This mode of installation will leave the configuration for toncore at 
+This mode of installation will leave the configuration for toncore at `/usr/bin/toncore/toncore.db`
