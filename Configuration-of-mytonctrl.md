@@ -14,5 +14,12 @@ su root -c 'bash install.sh -m <mode>'
 ```
 
 This mode of installation will leave:
-* Database of mytonctrl at `/home/vtamara/.local/share/mytonctrl/mytonctrl.db`
-* Database of toncore at `/usr/bin/toncore/toncore.db`
+* Database of mytonctrl at `/home/$USER/.local/share/mytonctrl/mytonctrl.db`
+* Database of toncore at `/home/$USER/.local/share/mytoncore/mytoncore.db'` or for user root `/usr/bin/toncore/toncore.db`
+* Wallets at `/home/$USER/.local/share/mytoncore/wallets/` with good mode:
+```
+-rw------- 1 vtamara vtamara  36 abr 30 12:06 wallet_001.addr
+-rw------- 1 vtamara vtamara  32 abr 30 12:06 wallet_001.pk
+-rw------- 1 vtamara vtamara 256 abr 30 12:06 wallet_001-query.boc
+```
+
