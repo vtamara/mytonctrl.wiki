@@ -1,4 +1,6 @@
 
+https://t.me/toncontests/4
+
 Following the instructions available at:
 https://ton.org/docs/#/howto/mining
 
